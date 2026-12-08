@@ -1,7 +1,7 @@
 // swift-tools-version:5.7
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 //
-// Version: 13.6.0.21648
+// Version: 13.6.0.21659
 // Summary: TXLiteAVSDK_Player
 // Description: TXLiteAVSDK Player is a playback component that enables you to integrate powerful video playback capabilities—comparable to
 // those of Tencent Video—using just a few lines of code.
@@ -24,18 +24,18 @@ let package = Package(
 
         .binaryTarget(
             name: "TXLiteAVSDK_Player",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player/13.6.0.21648/TXLiteAVSDK_Player.xcframework.zip",
-            checksum: "6456523aded9bba6df5a04ab0682fc9e7230ea22afba3ebf05cfc9dcb3d84c96"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player/13.6.0.21659/TXLiteAVSDK_Player.xcframework.zip",
+            checksum: "8e06500e1d5075a78ea31d55cde890d561ab4e08de69d393fe1ac42950033d25"
         ),
         .binaryTarget(
             name: "TXFFmpeg",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player/13.6.0.21648/TXFFmpeg.xcframework.zip",
-            checksum: "31f14b02402464576bf14439e64fc0ec4de2178c412bd99cd1b84586e928e5fa"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player/13.6.0.21659/TXFFmpeg.xcframework.zip",
+            checksum: "2ffbe3e0f660ee55ec873e5243948f6030e33685aafa338ce55f12f9c7e04963"
         ),
         .binaryTarget(
             name: "TXSoundTouch",
-            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player/13.6.0.21648/TXSoundTouch.xcframework.zip",
-            checksum: "c1e04f698afdf672331c8fdc3b4431b9790a45108c2aa468861b5204257a7bd9"
+            url: "https://liteav.sdk.qcloud.com/download/spm/13.6/player/13.6.0.21659/TXSoundTouch.xcframework.zip",
+            checksum: "ce82291b130c2cb17999c4f07a66b91e02db6a7585b812dd2e70149f96a8e042"
         ),
         // ==================== Wrapper Target ====================
 
